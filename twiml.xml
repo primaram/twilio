@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+    <Say language="es-ES">
+        Hola. Esta es una prueba de Twilio.
+    </Say>
+</Response>
